@@ -1,1 +1,1 @@
-Welcome to the kuar-examples-1-9 wiki!
+[『入門Kubernetes』正誤表](https://github.com/doublemarket/kuar-examples-1-9/wiki/Errata)
