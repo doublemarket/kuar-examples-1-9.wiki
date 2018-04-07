@@ -8,7 +8,13 @@
 
 | ページ | 項番 | 誤 | 正 |
 --------|------|----|-----
-| 12 | 1.4 4段落目 | Namespaceリビューとするコミットという機能を使用します | Namespaceという機能を使用します |
+| 12 | 1.4 4段落目 | Namespaceリビューとする<br>コミットという機能を使用します | Namespaceという機能を使用します |
+
+## 5章
+
+| ページ | 項番 | 誤 | 正 |
+--------|------|----|-----
+| 62 | 5.7.2 | メモリ使用量が256MBを超えると、<br>それ以上のメモリを使用できなくなります<br>（例えば、mallocが失敗します）。 | (使用できなくなるという点では誤りではありませんが、<br>具体的動作としてはコンテナが終了されます)<br>[動作を検証した記事](https://qiita.com/MahoTakara/items/ef8ce41dfb5bc9308185)<br>[公式ドキュメントの該当箇所](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/#exceed-a-containers-memory-limit) |
 
 ## 13章
 
