@@ -1,4 +1,4 @@
-# 『入門Kubernetes』正誤表
+# 『入門Kubernetes』正誤表および補足
 
 出版後に発見・報告を受けた間違いをまとめています。新しく間違いを見つけた場合、書籍名を添えて japan@oreilly.co.jp にメールするか、[@dblmkt](https://twitter.com/dblmkt)(翻訳者)にお知らせください。
 
@@ -14,7 +14,7 @@
 
 | ページ | 項番 | 誤 | 正 |
 --------|------|----|-----
-| 62 | 5.7.2 | メモリ使用量が256MBを超えると、<br>それ以上のメモリを使用できなくなります<br>（例えば、mallocが失敗します）。 | (使用できなくなるという点では誤りではありませんが、<br>具体的動作としてはコンテナが終了されます)<br>[動作を検証した記事](https://qiita.com/MahoTakara/items/ef8ce41dfb5bc9308185)<br>[公式ドキュメントの該当箇所](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/#exceed-a-containers-memory-limit) |
+| 62 | 5.7.2 | メモリ使用量が256MBを超えると、それ以上のメモリを使用できなくなります（例えば、mallocが失敗します）。 | (使用できなくなるという点では誤りではありませんが、具体的動作としてはコンテナが終了されます)<br>[動作を検証した記事](https://qiita.com/MahoTakara/items/ef8ce41dfb5bc9308185)<br>[公式ドキュメントの該当箇所](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/#exceed-a-containers-memory-limit) |
 
 ## 13章
 
