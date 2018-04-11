@@ -10,6 +10,35 @@
 --------|------|----|-----
 | 12 | 1.4 4段落目 | Namespaceリビューとする<br>コミットという機能を使用します | Namespaceという機能を使用します |
 
+## 2章
+
+| ページ | 項番 | 誤 | 正 |
+--------|------|----|-----
+| 19 | 2.2.1 | 下記参照 | 下記参照<br>[修正方法](https://github.com/kubernetes-up-and-running/kuard#manual-docker-build)<br>[指摘記事](https://qiita.com/shirot61/items/d1ceaee991a8b8d07b34) |
+
+### 誤
+
+```
+FROM alpine
+MAINTAINER Kelsey Hightower <kelsey.hightower@kuar.io>
+COPY bin/kuard /kuard
+ENTRYPOINT ["/kuard"]
+```
+
+　この文字列をDockerfile（慣習的にこのファイル名を使います）というテキストファイルに保存すれば、Docker イメージを作成できます。
+
+### 正
+
+```
+FROM alpine
+COPY bin/1/amd64/kuard /kuard
+ENTRYPOINT ["/kuard"]
+```
+
+　この文字列をDockerfile（慣習的にこのファイル名を使います）というテキストファイルに保存すれば、Docker イメージを作成できます。
+
+　まず、 `kuard` バイナリをビルドする必要があります。 `kuard` ディレクトリ内で  `make` を実行するとビルドできます。
+
 ## 5章
 
 | ページ | 項番 | 誤 | 正 |
