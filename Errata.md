@@ -50,3 +50,9 @@ ENTRYPOINT ["/kuard"]
 | ページ | 項番 | 誤 | 正 |
 --------|------|----|-----
 | 192 | 13.3.5 タイトル | 最後のポイント : Readiness probe | 最後のポイント : Liveness probe |
+
+## 14章
+
+| ページ | 項番 | 誤 | 正 |
+--------|------|----|-----
+| 196 | 14.1.3 | `APP_ID` | `APPLICATION_ID`<br>[指摘ツイート](https://twitter.com/aibou/status/984014368496119808) |
